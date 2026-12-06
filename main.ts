@@ -1,6 +1,6 @@
-import { mkdirSync as numMk, writeFileSync as numWr } from "node:fs";
-const numOut = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-const numLine =
-  "$43,150 at 00:00 UTC on 8 December 2026: Saturday's $40,833 flush forced a record $5B in realized losses, so the short-covering bounce stalls under Friday's $45,500 close while Monday's ETF print and a Fed-eve risk trim pin price above the $42,000 cost-basis shelf.";
-numMk(numOut, { recursive: true });
-numWr(`${numOut}/entry.txt`, numLine + "\n", "utf8");
+import { mkdirSync as mkDirBtcCall, writeFileSync as wrFileBtcCall } from "node:fs";
+
+const outDirBtcCall = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+const entryBtcCall = "$45,120 at 00:00 UTC on 8 December 2026: after the $40,833 flush, the $42,939 higher low holds and reclaiming 5 Dec's $45,028 close opens Friday's $45,500 midpoint, so Monday short-covering into the Fed lifts it; a close below $42,939 kills the bounce.";
+mkDirBtcCall(outDirBtcCall, { recursive: true });
+wrFileBtcCall(`${outDirBtcCall}/entry.txt`, entryBtcCall + "\n", "utf8");
